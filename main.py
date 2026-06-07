@@ -1,3 +1,4 @@
+#basis of the program
 def calculate_total(price, discount):
     try:
         price = float(price)
