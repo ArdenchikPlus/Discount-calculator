@@ -1,4 +1,3 @@
-#basis of the program
 def calculate_total(price, discount):
     try:
         price = float(price)
@@ -14,3 +13,17 @@ def calculate_total(price, discount):
     except ValueError:
         return "Error: non-numbers entered"
 
+print("To stop the program, type '/stop' at any time.")
+
+while True:
+    user_price = input("\nEnter the cost of the product: ")
+    if user_price == "/stop":
+        break
+
+    user_discount = input("Enter the discount as a percentage: ")
+    if user_discount == "/stop":
+        break
+
+    result = calculate_total(user_price, user_discount)
+
+    print(f"Result: {result}")
